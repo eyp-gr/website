@@ -14,41 +14,42 @@ const t = (key: string): string => {
 const members = [
     {
         id: 'panos',
-        image: '/assets/board/panos.jpg',
+        image: '/assets/board/panos.webp',
         emails: ['panagiotis.tziatzios@eypgreece.org', 'president@eypgreece.org'],
     },
     {
-        id: 'petros',
-        image: '/assets/board/petros.jpg',
-        emails: ['petros.katrakoulis@eypgreece.org', 'public.relations@eypgreece.org'],
-    },
-    {
-        id: 'alexandros',
-        image: '/assets/board/alexandros.jpg',
-        emails: ['alexandros.siomoulis@eypgreece.org', 'treasurer@eypgreece.org'],
-    },
-    {
-        id: 'stergiani',
-        image: '/assets/board/stergiani.jpg',
-        emails: ['stergiani.topalidou@eypgreece.org', 'info@eypgreece.org'],
-    },
-    {
-        id: 'maria',
-        image: '/assets/board/maria.png',
-        emails: ['maria.erotokritou@eypgreece.org', 'humanresources@eypgreece.org'],
-    },
-    {
-        id: 'iro',
-        image: '/assets/board/iro.jpg',
-        emails: ['iro.michailidi@eypgreece.org', 'international.relations@eypgreece.org'],
-    },
-    {
         id: 'ellie',
-        image: '/assets/board/ellie.jpg',
+        image: '/assets/board/ellie.webp',
         emails: ['eleni.gkesouli@eypgreece.org', 'communications@eypgreece.org'],
+    },
+    {
+        id: 'eva',
+        image: '/assets/board/eva.webp',
+        emails: ['eva.kafourou@eypgreece.org', 'international.relations@eypgreece.org'],
+    },
+    {
+        id: 'domniki',
+        image: '/assets/board/domniki.webp',
+        emails: ['domniki.chatzialexi@eypgreece.org', 'info@eypgreece.org'],
+    },
+    {
+        id: 'thanasis',
+        image: '/assets/board/thanasis.webp',
+        emails: ['athanasios.karageorgos@eypgreece.org', 'treasurer@eypgreece.org'],
+    },
+    {
+        id: 'dimitra',
+        image: '/assets/board/dimitra.webp',
+        emails: ['dimitra.tsiochantari@eypgreece.org', 'human.resources@eypgreece.org'],
+    },
+    {
+        id: 'theophilos',
+        image: '/assets/board/theophilos.webp',
+        emails: ['theophilos.karamanolis@eypgreece.org', 'public.relations@eypgreece.org'],
     },
 ];
 
+// Σημείωση για 2028: Το ΔΣ του 2027 έχει σειρά μελών: Πρόεδρος, Αντιπρόεδρος χ2, ΓΓ, Ταμίας, Μέλος x2.
 /* ---------- Ιστορικό ----------
    Σειρά μελών: Πρόεδρος, Αντιπρόεδρος, ΓΓ, Ταμίας, Μέλος x3.
    Τα ids παραπέμπουν στο executiveBoard.history.people του JSON. */
@@ -63,6 +64,7 @@ const pastBoardRoles = [
 ];
 
 const pastBoards = [
+    { year: '2026', people: ['tziatzios2', 'katrakoulis', 'siomoulis', 'topalidou', 'erotokritou', 'michailidi', 'gkesouli'] },
     { year: '2025', people: ['risvanis', 'karagkitsi', 'tziatzios', 'kazazis', 'pappa', 'marmaras', 'zormpa'] },
     { year: '2024', people: ['chrysafi', 'mentzelioti', 'syrta', 'giannakopoulou', 'stefanidou', 'mani', 'zormpa'] },
     { year: '2023', people: ['zagkana', 'varna', 'fotopoulou', 'dipla', 'chrysafi', 'mentzelioti', 'barlogianni'] },

@@ -271,8 +271,8 @@
       "en": "Executive Board"
     },
     "intro": {
-      "el": "Το <strong>Διοικητικό Συμβούλιο</strong> του ΕΚΝΕ για το έτος 2026, όπως εκλέχθηκε από τα μέλη του σωματείου, αποτελείται από τους:",
-      "en": "The <strong>Executive Board</strong> of EYP Greece for the year 2026, as elected by the members of the organization, consists of:"
+      "el": "Το <strong>Διοικητικό Συμβούλιο</strong> του ΕΚΝΕ για το έτος 2027, όπως εκλέχθηκε από τα μέλη του σωματείου, αποτελείται από τους:",
+      "en": "The <strong>Executive Board</strong> of EYP Greece for the year 2027, as elected by the members of the organization, consists of:"
     },
     "copied": {
       "el": "Αντιγράφηκε!",
@@ -281,31 +281,31 @@
     "members": {
       "panos": {
         "name": { "el": "Παναγιώτης Τζιάτζιος", "en": "Panagiotis Tziatzios" },
-        "role": { "el": "Πρόεδρος, Υπεύθυνος Ασφάλειας & Ευημερίας", "en": "President, Safe Person & Welfare Officer" }
-      },
-      "petros": {
-        "name": { "el": "Πέτρος Κατρακούλης", "en": "Petros Katrakoulis" },
-        "role": { "el": "Αντιπρόεδρος, Υπεύθυνος Δημοσίων Σχέσεων & Στρατηγικής Ανάπτυξης", "en": "Vice President, Responsible for Public Relations & Strategic Development" }
-      },
-      "stergiani": {
-        "name": { "el": "Στεργιανή Τοπαλίδου", "en": "Stergiani Topalidou" },
-        "role": { "el": "Γενική Γραμματέας, Υπεύθυνη Ανεύρεσης Πόρων", "en": "Secretary General, Responsible for Fundraising" }
-      },
-      "alexandros": {
-        "name": { "el": "Αλέξανδρος Σιωμούλης", "en": "Alexandros Siomoulis" },
-        "role": { "el": "Ταμίας", "en": "Treasurer" }
-      },
-      "maria": {
-        "name": { "el": "Μαρία Ερωτοκρίτου", "en": "Maria Erotokritou" },
-        "role": { "el": "Μέλος του Δ.Σ., Υπεύθυνη Ανθρώπινων Πόρων & Εξωστρέφειας", "en": "Board Member, Responsible for Human Resources & Outreach" }
-      },
-      "iro": {
-        "name": { "el": "Αργυρώ (Ηρώ) Μιχαηλίδη", "en": "Argyro (Iro) Michailidi" },
-        "role": { "el": "Μέλος του Δ.Σ., Υπεύθυνη Διεθνών Σχέσεων & Αποστολών", "en": "Board Member, Responsible for International Relations & Delegations" }
+        "role": { "el": "Πρόεδρος, Υπεύθυνος Ασφάλειας & Ευημερίας, Πληροφορικής", "en": "President, Responsible for Safety & Welfare, Information Technology" }
       },
       "ellie": {
         "name": { "el": "Ελένη Γκεσούλη", "en": "Eleni Gkesouli" },
-        "role": { "el": "Μέλος του Δ.Σ., Υπεύθυνη Μάρκετινγκ & Επικοινωνίας", "en": "Board Member, Responsible for Marketing & Communications" }
+        "role": { "el": "Αντιπρόεδρος, Υπεύθυνη Μάρκετινγκ & Επικοινωνίας, Πληροφορικής", "en": "Vice President, Responsible for Marketing & Communications, Information Technology" }
+      },
+      "eva": {
+        "name": { "el": "Ευαγγελία (Εύα) Καφούρου", "en": "Eva Kafourou" },
+        "role": { "el": "Αντιπρόεδρος, Υπεύθυνη Διεθνούς Διακυβέρνησης & Αποστολών", "en": "Vice President, Responsible for International Governance & National Coordination" }
+      },
+      "domniki": {
+        "name": { "el": "Δομνίκη Χατζηαλέξη", "en": "Domniki Chatzialexi" },
+        "role": { "el": "Γενική Γραμματέας", "en": "Secretary General" }
+      },
+      "thanasis": {
+        "name": { "el": "Αθανάσιος (Θανάσης) Καραγεώργος", "en": "Thanasis Karageorgos" },
+        "role": { "el": "Ταμίας, Υπεύθυνος Ανεύρεσης Πόρων", "en": "Treasurer, Responsible for Fundraising" }
+      },
+      "dimitra": {
+        "name": { "el": "Δήμητρα Τσιοχαντάρη", "en": "Dimitra Tsiochantari" },
+        "role": { "el": "Μέλος, Υπεύθυνη Ανθρώπινου Δυναμικού & Εξωστρέφειας", "en": "Member of the Board, Responsible for Human Resources & Outreach" }
+      },
+      "theophilos": {
+        "name": { "el": "Θεόφιλος Καραμανώλης", "en": "Theophilos Karamanolis" },
+        "role": { "el": "Μέλος, Υπεύθυνος Δημοσίων Σχέσεων", "en": "Member of the Board, Responsible for Public Relations" }
       }
     },
     "workingGroups": {
@@ -371,6 +371,13 @@
         "member": { "el": "Μέλος Δ.Σ.", "en": "Board Member" }
       },
       "people": {
+        "tziatzios2": { "el": "Παναγιώτης Τζιάτζιος", "en": "Panagiotis Tziatzios" },
+        "katrakoulis": { "el": "Πέτρος Κατρακούλης", "en": "Petros Katrakoulis" },
+        "siomoulis": { "el": "Αλέξανδρος Σιωμούλης", "en": "Alexandros Siomoulis" },
+        "topalidou": { "el": "Στεργιανή Τοπαλίδου", "en": "Stergiani Topalidou" },
+        "erotokritou": { "el": "Μαρία Ερωτοκρίτου", "en": "Maria Erotokritou" },
+        "michailidi": { "el": "Ηρω Μιχαηλίδη", "en": "Hera Michailidi" },
+        "gkesouli": { "el": "Έλενα Γκεσούλη", "en": "Elena Gkesouli" },
         "risvanis": { "el": "Γιώργος Ρισβάνης", "en": "George Risvanis" },
         "karagkitsi": { "el": "Κωνσταντίνα Καραγκίτση", "en": "Konstantina Karagkitsi" },
         "tziatzios": { "el": "Παναγιώτης Τζιάτζιος", "en": "Panagiotis Tziatzios" },
