@@ -1,0 +1,18 @@
+---
+const home = "https://eypgreece.org";
+---
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${home}`} />
+    <meta name="robots" content="noindex" />
+    <title>Page not found</title>
+    <script is:inline define:vars={{ home }}>
+        window.location.replace(home);
+    </script>
+</head>
+<body>
+<p>Page not found. <a href={home}>Go to the homepage</a>.</p>
+</body>
+</html>
